@@ -1,0 +1,1 @@
+My agent was 99% certain the bug was in your code — then quietly fixed its own typo and called the 1% a rounding error.
